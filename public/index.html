@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 2 API</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; background: #f7f9fc; color: #333; }
+    .container { max-width: 700px; margin: auto; padding: 2rem; background: white; border-radius: 10px; box-shadow: 0 0 20px rgba(0,0,0,0.05); }
+    h1 { color: #c0392b; }
+    code { display: block; background: #f1f1f1; padding: 0.75rem; border-radius: 6px; margin: 0.5rem 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Week 2 API</h1>
+    <p>This Express app provides the required assignment routes.</p>
+    <p>Available endpoints:</p>
+    <ul>
+      <li><code>GET /api</code> → returns <strong>My Week 2 API!</strong></li>
+      <li><code>POST /user</code> → accepts JSON <code>{ "name": "...", "email": "..." }</code></li>
+      <li><code>GET /user/:id</code> → returns <strong>User [id] profile</strong></li>
+    </ul>
+    <p>Example POST body:</p>
+    <code>{ "name": "BWAMBALE", "email": "arafatbwambale44@example.com" }</code>
+  </div>
+</body>
+</html>
